@@ -1,0 +1,103 @@
+body { font-family: flex; Arial; Margin: 0; background: #0B3D2E;}
+header { display: flex; justify-content: space-between; padding: 20x; align-items: centert; }
+header a { margin: 0 10 px; text-decoration: none; color: white; }
+header button { background: #0066cc; color: white; border: none; padding: 10px 20px; border-radius: 8px; }
+header, nav {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.hero h1 { line-height: 1.2; margin-bottom: 10px; }
+.hero { display: flex; justify-content: space_between; align-items: center; background: #d9e9ff; padding: 50px; gap: 30px; flex-wrap: wrap; }
+.hero div { flex: 1; min-width: 280px; }
+.hero img { width: 280px; height 280px; border-radius: 50%; border: 5px solid #0066cc; object-fit: cover; flex-shrink: 0; }
+
+.blue-btn { background: #0066cc; color: white; padding: 12px 20px; border: none; border-radius: 8px; }
+.white-btn { background: white; color: #0066cc; padding: 12px 20px; border: 1px solid #0066cc; border-radius: 8px; }
+
+.about, .skills, .shoutout { text-align: center; padding: 40px 20px; }
+.skills span { background: #0066cc; color: white; padding: 10px 20px; border-radius: 20px; display: inline-block; margin:5px; }
+.shoutout { background: #d9e9ff; margin: 20px; border-radius: 15px; }
+
+footer { background: #002a5e; color: white; text-align: center; padding: 15pxd;}
+.hire-hero { background: #0a1931; color: white; text-align: center; padding: 60px 20px; }
+.hire-hero h1 { color: white; font-size: 45px; }
+.hire-hero p { color: #d9e9ff; font-size: 18px; }
+.sweet-bg {  background: linear-gradient(135deg, #ffe8f3, #e6e6ff, #e6f0ff); padding: 50px 20px; text-align: center;
+}
+
+@keyframes tvRoll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+@media print {
+    button { display: none !important}
+    body { background: white; padding: 0; }
+    .cv-card { box-shadow: none; }
+}
+
+@media print {
+    button { display: none !important}
+    body { background: white; padding: 0; }
+    .cv-card { box-shadow: none; }
+}
+
+@media print {
+    button { display: none !important}
+    body { background: white; padding: 0; }
+    .cv-card { box-shadow: none; }
+}
+
+@media print {
+    button { display: none !important}
+    body { background: white; padding: 0; }
+    .cv-card { box-shadow: none; }
+}
+
+{
+    :root {
+        --main-green: #0B3D2E;
+        --gold: #D4A017;
+        --light-grey: #F8F6F0;
+        --text-dark: #1A1A1A; 
+    }
+
+    header {
+        background: var(--main-green);
+        color: white;
+    }
+
+    .whatsapp-button { 
+        background: #25D366;
+        color: white;
+    }
+
+    {
+        .your-picture-box {
+            background: #FFFFFF;
+            border: 3px solid var(--gold);
+        }
+
+        .h1, h2 {
+            color: var(--main-green);
+        }
+
+        body {
+            background: #F8F6F0 !important;
+        }
+        * {
+            border-color: #D4A017 !important;
+        }
+    }
+}

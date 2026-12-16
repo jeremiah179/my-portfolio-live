@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hire Me - Emmanuel Jeremiah Terkumba</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; background: #fff; color: #111; line-height: 1.6; }
+nav { display: flex; justify-content: space-between; align-items: center; padding: 18px 30px; background: #fff; }
+nav .logo { font-size: 24px; font-weight: 800; color: #0f1e3d; line-height: 1.1; }
+nav .links a { margin-left: 22px; color: #111; text-decoration: none; font-size: 16px; }
+nav .contact-btn { border: 1px solid #2563eb; color: #2563eb; padding: 4px 10px; border-radius: 6px; }
+.header { background: #0f1e3d; color: white; text-align: center; padding: 45px 20px; }
+.header h1 { font-size: 44px; }
+.header p { font-size: 17px; color: #cbd5e1; margin-top: 5px; }
+section { max-width: 650px; margin: 0 auto; padding: 30px 20px; }
+.form-box { background: #f8fafc; padding: 25px; border-radius: 12px; border: 1px solid #e2e8f0; }
+.form-box h2 { text-align: center; color: #0f1e3d; font-size: 22px; margin-bottom: 20px; }
+label { display: block; font-weight: 600; font-size: 14px; color: #0f1e3d; margin: 14px 0 6px; }
+input, select, textarea { width: 100%; padding: 13px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 15px; font-family: Arial, sans-serif; background: white; }
+textarea { height: 110px; resize: vertical; }
+input:focus, select:focus, textarea:focus { outline: none; border-color: #2563eb; }
+.btn { display: block; width: 100%; background: #0ea5e9; color: white; padding: 14px; border: none; border-radius: 8px; font-size: 17px; font-weight: bold; cursor: pointer; margin-top: 20px; }
+.btn:hover { background: #0284c7; }
+.note { text-align: center; font-size: 13px; color: #64748b; margin-top: 12px; }
+footer { background: #e8e8ea; text-align: center; padding: 15px; font-size: 13px; color: #333; margin-top: 20px; }
+@media (max-width: 600px) {
+  nav { padding: 15px; } nav .logo { font-size: 19px; } nav .links a { margin-left: 10px; font-size: 14px; }
+  .header h1 { font-size: 36px; } .form-box { padding: 18px; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">Emmanuel<br>J. Terkumba</div>
+<div class="links">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+
+
+<a class="contact-btn" href="contact.html">Contact</a>
+</div>
+</nav>
+
+<div class="header">
+<h1>Hire Me</h1>
+<p>Thank you for choosing me! Fill this form, I will reply fast.</p>
+</div>
+
+<section>
+<div class="form-box">
+<h2>Send me your project</h2>
+
+<form onsubmit="sendToWhatsApp(event)">
+<label>Your Name</label>
+<input id="name" type="text" placeholder="Enter your name" required>
+
+<label>Your Company Name</label>
+<input id="company" type="text" name="company" placeholder="Enter Your Company Name">
+<label>Project Location / Country</label>
+<select id="location" required>
+<option value="">Select your country...</option>
+<option>Afghanistan</option>
+<option>Albania</option>
+<option>Algeria</option>
+<option>Andorra</option>
+<option>Angola</option>
+<option>Antigua and Barbuda</option>
+<option>Argentina</option>
+<option>Armenia</option>
+<option>Australia</option>
+<option>Austria</option>
+<option>Azerbaijan</option>
+<option>Bahamas</option>
+<option>Bahrain</option>
+<option>Bangladesh</option>
+<option>Barbados</option>
+<option>Belarus</option>
+<option>Belgium</option>
+<option>Belize</option>
+<option>Benin</option>
+<option>Bhutan</option>
+<option>Bolivia</option>
+<option>Bosnia and Herzegovina</option>
+<option>Botswana</option>
+<option>Brazil</option>
+<option>Brunei</option>
+<option>Bulgaria</option>
+<option>Burkina Faso</option>
+<option>Burundi</option>
+<option>Cabo Verde</option>
+<option>Cambodia</option>
+<option>Cameroon</option>
+<option>Canada</option>
+<option>Central African Republic</option>
+<option>Chad</option>
+<option>Chile</option>
+<option>China</option>
+<option>Colombia</option>
+<option>Comoros</option>
+<option>Congo</option>
+<option>Costa Rica</option>
+<option>Croatia</option>
+<option>Cuba</option>
+<option>Cyprus</option>
+<option>Czech Republic</option>
+<option>Denmark</option>
+<option>Djibouti</option>
+<option>Dominica</option>
+<option>Dominican Republic</option>
+<option>Ecuador</option>
+<option>Egypt</option>
+<option>El Salvador</option>
+<option>Equatorial Guinea</option>
+<option>Eritrea</option>
+<option>Estonia</option>
+<option>Eswatini</option>
+<option>Ethiopia</option>
+<option>Fiji</option>
+<option>Finland</option>
+<option>France</option>
+<option>Gabon</option>
+<option>Gambia</option>
+<option>Georgia</option>
+<option>Germany</option>
+<option>Ghana</option>
+<option>Greece</option>
+<option>Grenada</option>
+<option>Guatemala</option>
+<option>Guinea</option>
+<option>Guinea-Bissau</option>
+<option>Guyana</option>
+<option>Haiti</option>
+<option>Honduras</option>
+<option>Hungary</option>
+<option>Iceland</option>
+<option>India</option>
+<option>Indonesia</option>
+<option>Iran</option>
+<option>Iraq</option>
+<option>Ireland</option>
+<option>Israel</option>
+<option>Italy</option>
+<option>Jamaica</option>
+<option>Japan</option>
+<option>
+
+
+<label>Your WhatsApp Number / Email Address</label>
+<input id="contact" type="text" placeholder="Enter WhatsApp Number or Email Address" required>
+
+<label>What job do you want to hire me for?</label>
+<select id="job" required>
+<option value="">Select Job...</option>
+<option>Website for my shop / business</option>
+<option>Personal Portfolio Website</option>
+<option>Church Website</option>
+<option>School Website</option>
+<option>Salon / Beauty Website</option>
+<option>Driving Job</option>
+<option>Other Job</option>
+</select>
+
+<label>Job Location</label>
+<select id="location">
+<option value="">Select Location...</option>
+<option>Lagos</option>
+<option>Abuja</option>
+<option>Port Harcourt</option>
+<option>Ibadan</option>
+<option>Other State in Nigeria</option>
+<option>Remote / Online</option>
+<option>Outside Nigeria</option>
+</select>
+
+<label>Tell me about the job, Salary, Start Date...</label>
+<textarea id="details" placeholder="Example: I want a website for my shop. My budget is... I want it to start by..."></textarea>
+
+<button class="btn" type="submit">HIRE EMMANUEL NOW →</button>
+<p class="note">Clicking "Hire Emmanuel Now" will open WhatsApp with your details ready to send.</p>
+</form>
+</div>
+</section>
+
+<footer>© 2026 Emmanuel Jeremiah Terkumba • Built with passion in Lagos, Nigeria</footer>
+
+<script>
+function sendToWhatsApp(event) {
+  event.preventDefault();
+  var name = document.getElementById('name').value;
+  var company = document.getElementById('company').value;
+  var contact = document.getElementById('contact').value;
+  var job = document.getElementById('job').value;
+  var location = document.getElementById('location').value;
+  var details = document.getElementById('details').value;
+  var msg = "Hello Emmanuel, I want to hire you!\n\nName: " + name + "\nCompany: " + company + "\nContact: " + contact + "\nJob: " + job + "\nLocation: " + location + "\nDetails: " + details;
+  // CHANGE THIS NUMBER TO YOUR OWN WHATSAPP NUMBER
+  var myNumber = "2349118395739";
+  window.open("https://wa.me/" + myNumber + "?text=" + encodeURIComponent(msg), "_blank");
+}
+</script>
+
+</body>
+</html>

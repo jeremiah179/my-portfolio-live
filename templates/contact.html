@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Me - Emmanuel Jeremiah Terkumba</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; background: #fff; color: #111827; line-height: 1.6; }
+nav { display: flex; justify-content: space-between; align-items: center; padding: 18px 30px; background: #fff; border-bottom: 1px solid #e5e7eb; }
+nav .logo { font-size: 22px; font-weight: 800; color: #0f1e3d; line-height: 1.1; }
+nav .links a { margin-left: 20px; color: #111827; text-decoration: none; font-size: 15px; font-weight: 500; }
+nav .links a:hover { color: #2563eb; }
+nav .contact-btn { border: 1px solid #2563eb; color: #2563eb; padding: 6px 12px; border-radius: 6px; }
+.header { background: #0f1e3d; color: white; text-align: center; padding: 55px 20px; }
+.header h1 { font-size: 44px; letter-spacing: -0.5px; }
+.header p { font-size: 17px; color: #cbd5e1; margin-top: 8px; }
+section { max-width: 680px; margin: 0 auto; padding: 35px 20px; }
+.intro { text-align: center; margin-bottom: 25px; }
+.intro h2 { color: #0f1e3d; font-size: 24px; }
+.intro p { color: #4b5563; margin-top: 8px; }
+.form-box { background: #f8fafc; padding: 30px; border-radius: 12px; border: 1px solid #e2e8f0; }
+label { display: block; font-weight: 600; font-size: 14px; color: #0f1e3d; margin: 16px 0 6px; }
+input, select, textarea { width: 100%; padding: 13px 14px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 15px; font-family: inherit; background: white; }
+textarea { height: 130px; resize: vertical; }
+input:focus, select:focus, textarea:focus { outline: none; border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37,99,235,0.1); }
+.btn { display: block; width: 100%; background: #2563eb; color: white; padding: 15px; border: none; border-radius: 8px; font-size: 17px; font-weight: 700; cursor: pointer; margin-top: 22px; }
+.btn:hover { background: #1d4ed8; }
+.note { text-align: center; font-size: 13px; color: #64748b; margin-top: 12px; }
+.direct { text-align: center; margin-top: 22px; background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 18px; }
+.direct b { color: #0f1e3d; }
+.direct a { color: #2563eb; text-decoration: none; font-weight: 600; }
+.trust { display: flex; justify-content: space-between; gap: 12px; margin-top: 20px; text-align: center; }
+.trust div { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 14px 10px; flex: 1; }
+.trust b { display: block; color: #0f1e3d; font-size: 14px; }
+.trust span { font-size: 12px; color: #64748b; }
+footer { background: #f1f5f9; text-align: center; padding: 18px; font-size: 13px; color: #64748b; }
+@media (max-width: 600px) {
+  nav { padding: 15px; } nav .logo { font-size: 19px; } nav .links a { margin-left: 10px; font-size: 14px; }
+  .header h1 { font-size: 36px; } .form-box { padding: 20px; } .trust { flex-direction: column; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">Emmanuel<br>J. Terkumba</div>
+<div class="links">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="hire.html">Hire Me</a>
+
+<a class="contact-btn" href="contact.html">Contact</a>
+</div>
+</nav>
+
+<div class="header">
+<h1>Contact Me</h1>
+<p>Let's talk. I would love to hear from you.</p>
+</div>
+
+<section>
+<div class="intro">
+<h2>Send Me a Message</h2>
+<p>Have a project, a question, or just want to say hello? Fill in the form below and I will reply within 24 hours.</p>
+</div>
+
+<div class="form-box">
+<form onsubmit="sendToWhatsApp(event)">
+<label>Your Name *</label>
+<input id="name" type="text" placeholder="e.g. John Okafor" required>
+
+<label>Your Email *</label>
+<input id="email" type="email" placeholder="e.g. you@example.com" required>
+
+<label>Your Country</label>
+<select id="country">
+<option value="">Select your country...</option>
+<option>Afghanistan</option><option>Albania</option><option>Algeria</option><option>Andorra</option><option>Angola</option><option>Antigua and Barbuda</option><option>Argentina</option><option>Armenia</option><option>Australia</option><option>Austria</option><option>Azerbaijan</option><option>Bahamas</option><option>Bahrain</option><option>Bangladesh</option><option>Barbados</option><option>Belarus</option><option>Belgium</option><option>Belize</option><option>Benin</option><option>Bhutan</option><option>Bolivia</option><option>Bosnia and Herzegovina</option><option>Botswana</option><option>Brazil</option><option>Brunei</option><option>Bulgaria</option><option>Burkina Faso</option><option>Burundi</option><option>Cabo Verde</option><option>Cambodia</option><option>Cameroon</option><option>Canada</option><option>Central African Republic</option><option>Chad</option><option>Chile</option><option>China</option><option>Colombia</option><option>Comoros</option><option>Congo</option><option>Costa Rica</option><option>Croatia</option><option>Cuba</option><option>Cyprus</option><option>Czech Republic</option><option>Denmark</option><option>Djibouti</option><option>Dominica</option><option>Dominican Republic</option><option>Ecuador</option><option>Egypt</option><option>El Salvador</option><option>Equatorial Guinea</option><option>Eritrea</option><option>Estonia</option><option>Eswatini</option><option>Ethiopia</option><option>Fiji</option><option>Finland</option><option>France</option><option>Gabon</option><option>Gambia</option><option>Georgia</option><option>Germany</option><option>Ghana</option><option>Greece</option><option>Grenada</option><option>Guatemala</option><option>Guinea</option><option>Guinea-Bissau</option><option>Guyana</option><option>Haiti</option><option>Honduras</option><option>Hungary</option><option>Iceland</option><option>India</option><option>Indonesia</option><option>Iran</option><option>Iraq</option><option>Ireland</option><option>Israel</option><option>Italy</option><option>Jamaica</option><option>Japan</option><option>Jordan</option><option>Kazakhstan</option><option>Kenya</option><option>Kiribati</option><option>Kuwait</option><option>Kyrgyzstan</option><option>Laos</option><option>Latvia</option><option>Lebanon</option><option>Lesotho</option><option>Liberia</option><option>Libya</option><option>Liechtenstein</option><option>Lithuania</option><option>Luxembourg</option><option>Madagascar</option><option>Malawi</option><option>Malaysia</option><option>Maldives</option><option>Mali</option><option>Malta</option><option>Marshall Islands</option><option>Mauritania</option><option>Mauritius</option><option>Mexico</option><option>Micronesia</option><option>Moldova</option><option>Monaco</option><option>Mongolia</option><option>Montenegro</option><option>Morocco</option><option>Mozambique</option><option>Myanmar</option><option>Namibia</option><option>Nauru</option><option>Nepal</option><option>Netherlands</option><option>New Zealand</option><option>Nicaragua</option><option>Niger</option><option>Nigeria</option><option>North Korea</option><option>North Macedonia</option><option>Norway</option><option>Oman</option><option>Pakistan</option><option>Palau</option><option>Palestine</option><option>Panama</option><option>Papua New Guinea</option><option>Paraguay</option><option>Peru</option><option>Philippines</option><option>Poland</option><option>Portugal</option><option>Qatar</option><option>Romania</option><option>Russia</option><option>Rwanda</option><option>Saint Kitts and Nevis</option><option>Saint Lucia</option><option>Saint Vincent and the Grenadines</option><option>Samoa</option><option>San Marino</option><option>Sao Tome and Principe</option><option>Saudi Arabia</option><option>Senegal</option><option>Serbia</option><option>Seychelles</option><option>Sierra Leone</option><option>Singapore</option><option>Slovakia</option><option>Slovenia</option><option>Solomon Islands</option><option>Somalia</option><option>South Africa</option><option>South Korea</option><option>South Sudan</option><option>Spain</option><option>Sri Lanka</option><option>Sudan</option><option>Suriname</option><option>Sweden</option><option>Switzerland</option><option>Syria</option><option>Taiwan</option><option>Tajikistan</option><option>Tanzania</option><option>Thailand</option><option>Togo</option><option>Tonga</option><option>Trinidad and Tobago</option><option>Tunisia</option><option>Turkey</option><option>Turkmenistan</option><option>Tuvalu</option><option>Uganda</option><option>Ukraine</option><option>United Arab Emirates</option><option>United Kingdom</option><option>United States</option><option>Uruguay</option><option>Uzbekistan</option><option>Vanuatu</option><option>Vatican City</option><option>Venezuela</option><option>Vietnam</option><option>Yemen</option><option>Zambia</option><option>Zimbabwe</option><option>Other Country</option><option>Remote / Online - Anywhere</option>
+</select>
+
+<label>What Can I Do For You? *</label>
+<textarea id="message" placeholder="Write your message here... e.g. I need a website for my business. My budget is... I want to start by..." required></textarea>
+
+<button class="btn" type="submit">Send Message →</button>
+<p class="note">Clicking "Send Message" will open WhatsApp with your message ready to send.</p>
+</form>
+</div>
+
+<div class="direct">
+<b>Prefer Email?</b><br>
+Or email me directly: <a href="mailto:jeremiahtivzua179@gmail.com">jeremiahtivzua179@gmail.com</a>
+</div>
+
+<div class="trust">
+<div><b>✓ Fast Response</b><span>I reply within 24 hours</span></div>
+<div><b>✓ Worldwide</b><span>I work with clients globally</span></div>
+<div><b>✓ Confidential</b><span>Your details are safe</span></div>
+</div>
+</section>
+
+<footer>© 2026 Emmanuel Jeremiah Terkumba • Web Developer based in Lagos, Nigeria • All Rights Reserved</footer>
+
+<script>
+function sendToWhatsApp(e){
+  e.preventDefault();
+  var name = document.getElementById('name').value;
+  var email = document.getElementById('email').value;
+  var country = document.getElementById('country').value;
+  var message = document.getElementById('message').value;
+  var msg = "Hello Emmanuel,\n\nMy Name: " + name + "\nMy Email: " + email + "\nMy Country: " + country + "\n\nMessage: " + message;
+  // CHANGE THIS TO YOUR WHATSAPP NUMBER - e.g. 2348031234567
+  var myNumber = "2349118395739";
+  window.open("https://wa.me/" + myNumber + "?text=" + encodeURIComponent(msg), "_blank");
+}
+</script>
+
+</body>
+</html>

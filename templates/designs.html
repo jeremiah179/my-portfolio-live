@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Designs - Emmanuel Jeremiah Terkumba</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; background: #fff; color: #111827; line-height: 1.6; }
+nav { display: flex; justify-content: space-between; align-items: center; padding: 18px 30px; background: #fff; border-bottom: 1px solid #e5e7eb; }
+nav .logo { font-size: 20px; font-weight: 800; color: #0f1e3d; line-height: 1.1; }
+nav .links a { margin-left: 18px; color: #111827; text-decoration: none; font-size: 15px; font-weight: 500; }
+nav .links a:hover { color: #2563eb; }
+nav .contact-btn { border: 1px solid #2563eb; color: #2563eb; padding: 6px 12px; border-radius: 6px; }
+.header { background: #0f1e3d; color: white; text-align: center; padding: 55px 20px; }
+.header h1 { font-size: 44px; }
+.header p { font-size: 17px; color: #cbd5e1; margin-top: 8px; }
+section { max-width: 900px; margin: 0 auto; padding: 35px 20px; }
+.intro { text-align: center; margin-bottom: 30px; }
+.intro h2 { color: #0f1e3d; font-size: 24px; }
+.intro p { color: #4b5563; margin-top: 8px; }
+.grid { display: flex; gap: 20px; }
+.card { flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; }
+.card img { width: 100%; display: block; aspect-ratio: 1 / 1; object-fit: cover; }
+.card-body { padding: 20px; }
+.card-body .tag { display: inline-block; background: #dbeafe; color: #1d4ed8; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 20px; }
+.card-body h3 { color: #0f1e3d; font-size: 19px; margin: 10px 0 6px; }
+.card-body p { color: #4b5563; font-size: 14px; }
+.card-body .meta { margin-top: 12px; font-size: 13px; color: #64748b; }
+.badge { display: inline-block; background: #fef3c7; color: #92400e; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 20px; margin-left: 6px; }
+.services { display: flex; gap: 12px; margin-top: 30px; text-align: center; }
+.services div { flex: 1; background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 16px 10px; }
+.services b { display: block; color: #0f1e3d; }
+.services span { font-size: 13px; color: #64748b; }
+.btns { display: flex; gap: 12px; justify-content: center; margin-top: 30px; flex-wrap: wrap; }
+.btn { padding: 13px 24px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 16px; }
+.btn-blue { background: #2563eb; color: white; }
+.btn-white { border: 1px solid #cbd5e1; color: #0f1e3d; background: white; }
+footer { background: #f1f5f9; text-align: center; padding: 18px; font-size: 13px; color: #64748b; }
+@media (max-width: 600px) { .grid { flex-direction: column; } .header h1 { font-size: 36px; } .services { flex-direction: column; } }
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">Emmanuel<br>J. Terkumba</div>
+<div class="links">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+
+<a href="hire.html">Hire Me</a>
+<a href="contact.html">Contact</a>
+<a class="contact-btn" href="contact.html">Contact</a>
+</div>
+</nav>
+
+<div class="header">
+<h1>My Designs</h1>
+<p>I don't just build websites - I design flyers that attract people.</p>
+</div>
+
+<section>
+<div class="intro">
+<h2>Featured Work</h2>
+<p>Real flyers I designed for a real client - RCCG Forerunner Mega Parish, Oghara, Delta State.</p>
+</div>
+
+<div class="grid">
+<!-- DESIGN 1 -->
+<div class="card">
+<img src="born-to-reign.jpeg" alt="Born To Reign Flyer">
+<div class="card-body">
+<span class="tag">CHURCH FLYER</span>
+<span class="badge">★ BEST DESIGN</span>
+<h3>Born To Reign - Children & Teenagers Program</h3>
+<p>Designed a flyer for RCCG Forerunner Mega Parish monthly program. Clean layout, royal crown, and warm colours to attract children, teenagers and parents.</p>
+<div class="meta"><b>Client:</b> RCCG Forerunner Mega Parish<br><b>Venue:</b> 8, Asha Street, Oghara, Delta State<br><b>Role:</b> Graphic Designer</div>
+</div>
+</div>
+
+<!-- DESIGN 2 -->
+<div class="card">
+<img src="born-to-rule.jpeg" alt="Born To Rule Flyer">
+<div class="card-body">
+<span class="tag">EVENT FLYER</span>
+<h3>Born To Rule - Alternative Concept</h3>
+<p>Second concept for the same program. Bold typography and strong colours. Created to give the client two different styles to choose from.</p>
+<div class="meta"><b>Client:</b> RCCG Forerunner Mega Parish<br><b>Venue:</b> 8, Asha Street, Oghara, Delta State<br><b>Role:</b> Graphic Designer</div>
+</div>
+</div>
+</div>
+
+<div class="services">
+<div><b>🎨 Flyer Design</b><span>Church, Business, Birthday</span></div>
+<div><b>💻 Web Design</b><span>Clean & Modern Websites</span></div>
+<div><b>📱 Social Media</b><span>Posts that attract clients</span></div>
+</div>
+
+<div class="btns">
+<a class="btn btn-blue" href="hire.html">Hire Me For Your Design →</a>
+<a class="btn btn-white" href="contact.html">Contact Me</a>
+</div>
+</section>
+
+<footer>© 2026 Emmanuel Jeremiah Terkumba • Web Developer & Graphic Designer in Lagos, Nigeria</footer>
+</body>
+</html>

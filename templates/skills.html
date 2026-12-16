@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Skills - Emmanuel Jeremiah Terkumba</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; background: #fff; color: #111827; line-height: 1.6; }
+nav { display: flex; justify-content: space-between; align-items: center; padding: 18px 30px; background: #fff; border-bottom: 1px solid #e5e7eb; }
+nav .logo { font-size: 20px; font-weight: 800; color: #0f1e3d; line-height: 1.1; }
+nav .links a { margin-left: 18px; color: #111827; text-decoration: none; font-size: 15px; font-weight: 500; }
+nav .links a:hover { color: #2563eb; }
+nav .contact-btn { border: 1px solid #2563eb; color: #2563eb; padding: 6px 12px; border-radius: 6px; }
+.header { background: #0f1e3d; color: white; text-align: center; padding: 55px 20px; }
+.header h1 { font-size: 44px; }
+.header p { font-size: 17px; color: #cbd5e1; margin-top: 8px; }
+section { max-width: 900px; margin: 0 auto; padding: 35px 20px; }
+.intro { text-align: center; margin-bottom: 25px; }
+.intro h2 { color: #0f1e3d; font-size: 24px; }
+.intro p { color: #4b5563; margin-top: 8px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 20px; }
+.card h3 { color: #0f1e3d; font-size: 18px; }
+.card p { color: #4b5563; font-size: 14px; margin: 6px 0 12px; }
+.top { display: flex; justify-content: space-between; align-items: center; }
+.badge { font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 20px; }
+.badge-expert { background: #dcfce7; color: #166534; }
+.badge-growing { background: #fef9c3; color: #854d0e; }
+.badge-learning { background: #dbeafe; color: #1d4ed8; }
+.bar-bg { background: #e2e8f0; height: 8px; border-radius: 20px; overflow: hidden; margin-top: 8px; }
+.bar { height: 100%; background: #2563eb; border-radius: 20px; }
+.bar-label { display: flex; justify-content: space-between; font-size: 12px; font-weight: 700; color: #64748b; margin-top: 6px; }
+.tools { text-align: center; margin-top: 35px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 22px 15px; }
+.tools h3 { color: #0f1e3d; margin-bottom: 12px; }
+.tools span { display: inline-block; background: white; border: 1px solid #e2e8f0; padding: 7px 14px; border-radius: 20px; font-size: 13px; font-weight: 700; margin: 4px; }
+.btns { display: flex; gap: 12px; justify-content: center; margin-top: 30px; flex-wrap: wrap; }
+.btn { padding: 13px 24px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 16px; }
+.btn-blue { background: #2563eb; color: white; }
+.btn-white { border: 1px solid #cbd5e1; color: #0f1e3d; background: white; }
+footer { background: #f1f5f9; text-align: center; padding: 18px; font-size: 13px; color: #64748b; }
+@media (max-width: 600px) { .grid { grid-template-columns: 1fr; } .header h1 { font-size: 36px; } }
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">Emmanuel<br>J. Terkumba</div>
+<div class="links">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="skills.html">Skills</a>
+<a href="designs.html">My Designs</a>
+<a href="hire.html">Hire Me</a>
+<a href="contact.html">Contact</a>
+<a class="contact-btn" href="contact.html">Contact</a>
+</div>
+</nav>
+
+<div class="header">
+<h1>My Skills</h1>
+<p>Technologies I use to build websites that bring clients.</p>
+</div>
+
+<section>
+<div class="intro">
+<h2>What I Can Do For You</h2>
+<p>From design to code - I handle your full project, no need for 2 different people.</p>
+</div>
+
+<div class="grid">
+<!-- 1 -->
+<div class="card">
+<div class="top"><h3>🎨 UI / UX Design</h3><span class="badge badge-expert">Expert</span></div>
+<p>I design clean, modern interfaces that make people trust your business.</p>
+<div class="bar-bg"><div class="bar" style="width:90%"></div></div>
+<div class="bar-label"><span>Proficiency</span><span>90%</span></div>
+</div>
+
+<!-- 2 -->
+<div class="card">
+<div class="top"><h3>💻 HTML & CSS</h3><span class="badge badge-expert">Expert</span></div>
+<p>Clean, fast and responsive websites that look good on phone and laptop.</p>
+<div class="bar-bg"><div class="bar" style="width:92%"></div></div>
+<div class="bar-label"><span>Proficiency</span><span>92%</span></div>
+</div>
+
+<!-- 3 -->
+<div class="card">
+<div class="top"><h3>⚡ JavaScript</h3><span class="badge badge-growing">Growing</span></div>
+<p>Dark mode, menus, forms, animations and interactive features.</p>
+<div class="bar-bg"><div class="bar" style="width:70%"></div></div>
+<div class="bar-label"><span>Proficiency</span><span>70%</span></div>
+</div>
+
+<!-- 4 -->
+<div class="card">
+<div class="top"><h3>🖌️ Figma</h3><span class="badge badge-growing">Growing</span></div>
+<p>I design layouts and prototypes in Figma before I start coding.</p>
+<div class="bar-bg"><div class="bar" style="width:75%"></div></div>
+<div class="bar-label"><span>Proficiency</span><span>75%</span></div>
+</div>
+
+<!-- 5 NEW -->
+<div class="card">
+<div class="top"><h3>🐍 Python & Flask</h3><span class="badge badge-growing">Growing</span></div>
+<p>I build contact forms and small web apps that actually work and save messages.</p>
+<div class="bar-bg"><div class="bar" style="width:65%"></div></div>
+<div class="bar-label"><span>Proficiency</span><span>65%</span></div>
+</div>
+
+<!-- 6 NEW -->
+<div class="card">
+<div class="top"><h3>🎨 Graphic Design / Canva</h3><span class="badge badge-expert">Expert</span></div>
+<p>Church flyers, business flyers and social media posts that attract people.</p>
+<div class="bar-bg"><div class="bar" style="width:88%"></div></div>
+<div class="bar-label"><span>Proficiency</span><span>88%</span></div>
+</div>
+</div>
+
+<div class="tools">
+<h3>🛠️ Tools I Use Everyday</h3>
+<span>VS Code</span><span>Canva</span><span>Figma</span><span>GitHub</span><span>WhatsApp</span><span>Chrome</span>
+</div>
+
+<div class="btns">
+<a class="btn btn-blue" href="designs.html">See My Work →</a>
+<a class="btn btn-white" href="hire.html">Hire Me</a>
+</div>
+</section>
+
+<footer>© 2026 Emmanuel Jeremiah Terkumba • Web Developer & Graphic Designer in Lagos, Nigeria</footer>
+</body>
+</html>

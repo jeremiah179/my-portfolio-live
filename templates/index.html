@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emmanuel Jeremiah Terkumba - Full-Stack Developer & Designer</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; background: #fff; color: #111827; line-height: 1.6; transition: 0.3s; }
+body.dark { background: #0f172a; color: #e2e8f0; }
+body.dark nav, body.dark .card { background: #1e293b; color: white; border-color: #334155; }
+body.dark .hero { background: #1e293b; }
+nav { display: flex; justify-content: space-between; align-items: center; padding: 18px 30px; background: #fff; border-bottom: 1px solid #e5e7eb; position: sticky; top: 0; z-index: 100; }
+nav .logo { font-size: 20px; font-weight: 800; color: #0f1e3d; line-height: 1.1; }
+body.dark nav .logo { color: white; }
+nav .links { display: flex; gap: 18px; align-items: center; }
+nav .links a { color: #111827; text-decoration: none; font-size: 15px; font-weight: 500; }
+body.dark nav .links a { color: white; }
+#darkBtn { cursor: pointer; border: 1px solid #2563eb; background: white; color: #2563eb; padding: 6px 12px; border-radius: 20px; font-weight: 700; }
+#menuBtn { display: none; font-size: 24px; cursor: pointer; background: none; border: none; }
+.hero { background: #0f1e3d; color: white; text-align: center; padding: 50px 20px 60px; }
+.profile-pic { width: 150px; height: 150px; object-fit: cover; border-radius: 50%; border: 4px solid #60a5fa; box-shadow: 0 0 0 4px rgba(255,255,255,0.15), 0 10px 25px rgba(0,0,0,0.4); margin-bottom: 16px; }
+.hero h1 { font-size: 46px; line-height: 1.1; }
+.hero h1 span { color: #60a5fa; }
+.hero p { font-size: 18px; color: #cbd5e1; margin: 14px 0 22px; }
+.available { display: inline-block; background: #22c55e; color: white; font-size: 13px; font-weight: 700; padding: 6px 14px; border-radius: 20px; margin-bottom: 16px; }
+.btn { padding: 13px 24px; border-radius: 8px; font-weight: 700; text-decoration: none; display: inline-block; }
+.btn-blue { background: #2563eb; color: white; }
+.btn-white { background: white; color: #0f1e3d; margin-left: 10px; }
+section { max-width: 900px; margin: 0 auto; padding: 35px 20px; }
+.grid { display: flex; gap: 16px; margin-top: 20px; }
+.card { flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 20px; text-align: center; }
+.card h3 { color: #0f1e3d; }
+body.dark .card h3 { color: white; }
+.skills { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 15px; }
+.skills span { background: #dbeafe; color: #1d4ed8; padding: 7px 14px; border-radius: 20px; font-size: 13px; font-weight: 700; }
+form { background: #f8fafc; padding: 22px; border-radius: 12px; margin-top: 20px; }
+body.dark form { background: #1e293b; }
+input, textarea { width: 100%; padding: 12px; margin: 8px 0; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 15px; }
+#msg { color: red; font-size: 14px; font-weight: 700; }
+#success { color: green; font-size: 15px; font-weight: 700; display: none; }
+footer { background: #f1f5f9; text-align: center; padding: 18px; font-size: 13px; color: #64748b; }
+@media (max-width: 650px) { .grid { flex-direction: column; } .hero h1 { font-size: 34px; } #menuBtn { display: block; } nav .links { display: none; flex-direction: column; position: absolute; top: 70px; left: 0; right: 0; background: white; padding: 20px; } body.dark nav .links { background: #1e293b; } nav .links.open { display: flex; } }
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">Emmanuel<br>J. Terkumba</div>
+<button id="menuBtn">☰</button>
+<div class="links" id="navLinks">
+    <a href="skills.html">My Skills</a>
+<a href="history.html">My History</a>
+<a href="about.html">About</a>
+<a href="designs.html">My Designs</a>
+<a href="hire.html">Hire Me</a>
+<a href="professional-skills.html">Professional Skills</a>
+<button id="darkBtn" onclick="toggleDark()">🌙 Dark Mode</button>
+</div>
+</nav>
+
+<div class="hero">
+<img src="emmanuel.jpg" alt="Emmanuel Jeremiah Terkumba" class="profile-pic">
+<br>
+<span class="available">● Available for Work</span>
+<h1>Hi, I'm Emmanuel<br><span>Full-Stack Developer & Designer</span></h1>
+<p>I build websites that bring clients. I also design flyers that attract people.<br>Based in Lagos, Nigeria - Available for work.</p>
+<a class="btn btn-blue" href="hire.html">Hire Me →</a>
+<a class="btn btn-white" href="designs.html">See My Designs</a>
+<p style="margin-top:18px; font-size:14px;">⭐ <span id="count">0</span> Projects Completed | ⭐ 5.0 Rating</p>
+</div>
+
+<section>
+<h2 style="text-align:center;">What I Do</h2>
+<div class="grid">
+<div class="card"><h3>💻 Web Development</h3><p>Clean, fast websites with HTML, CSS, JavaScript & Python.</p></div>
+<div class="card"><h3>🎨 Graphic Design</h3><p>Church flyers, business flyers, social media designs.</p></div>
+<div class="card"><h3>🐍 Python Projects</h3><p>Flask websites, contact systems, small apps.</p></div>
+</div>
+
+<h2 style="text-align:center; margin-top:35px;">My Skills</h2>
+<div class="skills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>Flask</span><span>Graphic Design</span><span>Canva</span></div>
+
+<h2 style="text-align:center; margin-top:35px;">Contact Me Fast</h2>
+<form action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="a6957526-c200-480b-b222-7ccc712e4472">
+  <input type="hidden" name="subject" value="New Client Message From Your Website!">
+  <input type="text" name="name" placeholder="Your Name" required>
+  <input type="email" name="email" placeholder="Your Email" required>
+  <textarea name="message" placeholder="Your Message" required></textarea>
+  <button type="submit">Submit</button>
+</form>
+ 
+</section>
+
+<footer>© 2026 Emmanuel Jeremiah Terkumba • Lagos, Nigeria • Built with HTML, CSS, JavaScript & Python</footer>
+
+<script>
+function toggleDark(){
+  document.body.classList.toggle('dark');
+  let btn = document.getElementById('darkBtn');
+  btn.textContent = document.body.classList.contains('dark') ? '☀️ Light Mode' : '🌙 Dark Mode';
+}
+document.getElementById('menuBtn').onclick = function(){
+  document.getElementById('navLinks').classList.toggle('open');
+}
+let n = 0;
+let timer = setInterval(function(){
+  n++; document.getElementById('count').textContent = n;
+  if(n >= 15) clearInterval(timer);
+}, 100);
+function checkForm(e){
+  e.preventDefault();
+  let name = document.getElementById('name').value.trim();
+  let phone = document.getElementById('phone').value.trim();
+  let msg = document.getElementById('message').value.trim();
+  let err = document.getElementById('msg');
+  if(name === ''){ err.textContent = '⚠️ Please fill your name!'; return false; }
+  if(phone === ''){ err.textContent = '⚠️ Please fill your WhatsApp number!'; return false; }
+  if(msg === ''){ err.textContent = '⚠️ Please tell me what website you want!'; return false; }
+  err.textContent = '';
+  document.getElementById('success').style.display = 'block';
+  let text = 'Hi Emmanuel, I am ' + name + '. I want: ' + msg;
+  window.open('https://wa.me/2349118395739?text=' + encodeURIComponent(text), '_blank');
+  return false;
+}
+</script>
+</body>
+</html>
