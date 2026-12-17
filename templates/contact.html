@@ -68,24 +68,39 @@ footer { background: #f1f5f9; text-align: center; padding: 18px; font-size: 13px
 <div class="form-box">
 
 </script>
-  <form onsubmit="sendToWhatsApp(event)">
+  <form id="contactForm">
   <input type="text" id="name" placeholder="Your Name" required style="width:100%; padding:12px; margin-bottom:10px;">
+  
+  <select id="country" style="width:100%; padding:12px; margin-bottom:10px;">
+    <option value="">Select your country...</option>
+    <option>Nigeria</option>
+    <option>Ghana</option>
+    <option>USA</option>
+    <option>UK</option>
+    <option>Canada</option>
+    <option>Australia</option>
+    <option>Other</option>
+  </select>
+
   <input type="text" id="location" placeholder="Your Location" required style="width:100%; padding:12px; margin-bottom:10px;">
   <input type="text" id="job" placeholder="What job? e.g. Chef, Driver" required style="width:100%; padding:12px; margin-bottom:10px;">
   <textarea id="message" placeholder="Your Message" required style="width:100%; padding:12px; margin-bottom:10px;"></textarea>
-  <button type="submit" style="background:#25D366; color:white; padding:14px; border:none; border-radius:30px; width:100%; font-weight:bold;">Send To WhatsApp →</button>
+  
+  <button type="submit" style="background:#25D366; color:white; padding:14px; border:none; border-radius:30px; width:100%; font-weight:bold; cursor:pointer;">Send To WhatsApp →</button>
 </form>
 
 <script>
-function sendToWhatsApp(e){
+document.getElementById('contactForm').addEventListener('submit', function(e){
   e.preventDefault();
   var name = document.getElementById('name').value;
+  var country = document.getElementById('country').value;
   var loc = document.getElementById('location').value;
   var job = document.getElementById('job').value;
   var msg = document.getElementById('message').value;
-  var text = "Hi Emmanuel, My name is " + name + ". Location: " + loc + ". Job: " + job + ". Message: " + msg;
+  var text = "Hi Emmanuel, My name is " + name + ". Country: " + country + ". Location: " + loc + ". Job: " + job + ". Message: " + msg;
   window.open("https://wa.me/2349118395739?text=" + encodeURIComponent(text), "_blank");
-}
+});
+</script>
 </script>
 
 
