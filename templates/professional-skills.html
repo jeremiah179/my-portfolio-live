@@ -1,61 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Profesional Skills - Emmanuel</title>
-        <style>
-            body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f8f9fa; color: #222; }
-            header { background: #1e3a8a; color: white; padding: 20px; text-align: center; }
-            nav { background: #fff; padding: 12px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
-            nav a { margin: 0 12px; text-decoration: none; color: #1e3a8a; font-weight: bold; }
-            nav a.active { border-bottom: 3px solid #1e3a8a; padding-bottom: 3px; }
-            .container { max-width: 800px; margin: 30px auto; padding: 0 20; }
-            .card { background: white; padding: 20px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
-            footer { text-align: center; padding: 20px; background: #1e3a8a; color: white; margin-top: 40px; }
-        </style>
-    </head>
-    <body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Skills - Emmanuel J. Terkumba</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f8f9fa; color: #222; }
+  header { background: #0f2447; color: white; padding: 35px 20px; text-align: center; }
+  header h1 { margin: 0; font-size: 32px; }
+  header p { opacity: 0.85; }
+  nav { background: #fff; padding: 14px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); position: sticky; top: 0; }
+  nav a { margin: 0 10px; text-decoration: none; color: #0f2447; font-weight: bold; font-size: 14px; }
+  nav a.active { color: #2563eb; border-bottom: 3px solid #2563eb; padding-bottom: 3px; }
+  .container { max-width: 900px; margin: 30px auto; padding: 0 20px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+  .card { background: white; padding: 25px; border-radius: 16px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); text-align: center; }
+  .card .icon { font-size: 48px; margin-bottom: 10px; }
+  .card h2 { margin: 10px 0; color: #0f2447; }
+  .card p { color: #555; line-height: 1.6; }
+  .card .tag { display: inline-block; background: #e0eaff; color: #1e3a8a; padding: 5px 12px; border-radius: 20px; font-size: 12px; font-weight: bold; margin-top: 10px; }
+  .cta { text-align: center; margin: 35px 0; }
+  .cta a { background: #2563eb; color: white; padding: 14px 28px; border-radius: 30px; text-decoration: none; font-weight: bold; display: inline-block; }
+  footer { text-align: center; padding: 20px; background: #0f2447; color: white; margin-top: 40px; }
+</style>
+</head>
+<body>
 
-        <header>
-            <h1> PROFESSIONAL SKILLS</h1>
-            <p>Beyond Technology, I bring hands-on experience accross multiple fields.</p>
-        </header>
+<header>
+  <h1>PROFESSIONAL SKILLS</h1>
+  <p>Beyond Technology, I bring hands-on experience across multiple fields.</p>
+</header>
 
-        <nav>
-            <a href="/index">Home</a>
-             <a href="/history">My History</a>
-              <a href="/skills">Tech Skills</a>
-              
-        </nav>
+<nav>
+  <a href="/">Home</a>
+  <a href="/skills">My Skills</a>
+  <a href="/history">My History</a>
+  <a href="/about">About</a>
+  <a href="/designs">My Designs</a>
+  <a href="/hire">Hire Me</a>
+  <a href="/professional-skills" class="active">Professional Skills</a>
+  <a href="/contact">Contact</a>
+</nav>
 
-        <div class="container">
+<div class="container">
+  <div class="grid">
 
-            <div class="card">
-                <h2> Driving</h2>
-                <p>Licensed and ecperienced driver with a strong focus on safety, puntuality, and road discipline.</p>
-            </div>
+    <div class="card">
+      <div class="icon">🚗</div>
+      <h2>Driving</h2>
+      <p>Licensed and experienced driver with a strong focus on safety, punctuality, and road discipline. I know Lagos roads well.</p>
+      <span class="tag">Available for Hire</span>
+    </div>
 
-            <div class="card">
-                <h2> Chef/ Culinary Arts</h2>
-                <p>Skilled in food preparatiopn, kitchen management, and delivering high-quality meals with consistncyand care.</p>
-            </div>
+    <div class="card">
+      <div class="icon">👨‍🍳</div>
+      <h2>Chef / Culinary Arts</h2>
+      <p>Skilled in food preparation, kitchen management, and delivering high-quality meals with consistency and care. From small family meals to big parties.</p>
+      <span class="tag">Available for Hire</span>
+    </div>
 
-            <div class="card">
-                <h2> Cashier</h2>
-                <p>Experience in handling cash and transactions, maintaining accurate records, and providing excellent customer service.</p>
-            </div>
+    <div class="card">
+      <div class="icon">💰</div>
+      <h2>Cashier</h2>
+      <p>Experienced in handling cash transactions, maintaining accurate records, and providing excellent customer service with a smile.</p>
+      <span class="tag">Available for Hire</span>
+    </div>
 
-            <div class="card">
-                <h1>Receptionist / Front Desk</h1>
-                <p>Professional in welcoming guests, managing calls and bookings, and creating a positive first impression for every visitor. </p>
-            </div>
+    <div class="card">
+      <div class="icon">🏨</div>
+      <h2>Receptionist / Front Desk</h2>
+      <p>Professional in welcoming guests, managing calls and bookings, and creating a positive first impression for every visitor.</p>
+      <span class="tag">Available for Hire</span>
+    </div>
 
-        </div>
+  </div>
 
-        <footer>
-           &copy; 2026 Emmanuel - All Right Reserved
-        </footer>
-        
-    </body>
+  <div class="cta">
+    <p>Need any of these services?</p>
+    <a href="/hire">Hire Me Now →</a>
+  </div>
+</div>
+
+<footer>
+  © 2026 Emmanuel J. Terkumba - All Rights Reserved
+</footer>
+
+</body>
 </html>
