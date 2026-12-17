@@ -82,14 +82,25 @@ footer { background: #f1f5f9; text-align: center; padding: 18px; font-size: 13px
 <div class="skills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>Flask</span><span>Graphic Design</span><span>Canva</span></div>
 
 <h2 style="text-align:center; margin-top:35px;">Contact Me Fast</h2>
-<form action="https://api.web3forms.com/submit" method="POST">
-  <input type="hidden" name="access_key" value="a6957526-c200-480b-b222-7ccc712e4472">
-  <input type="hidden" name="subject" value="New Client Message From Your Website!">
-  <input type="text" name="name" placeholder="Your Name" required>
-  <input type="email" name="email" placeholder="Your Email" required>
-  <textarea name="message" placeholder="Your Message" required></textarea>
-  <button type="submit">Submit</button>
+<form onsubmit="sendToWhatsApp(event)">
+  <input type="text" id="name" placeholder="Your Name" required style="width:100%; padding:12px; margin-bottom:10px;">
+  <input type="text" id="location" placeholder="Your Location" required style="width:100%; padding:12px; margin-bottom:10px;">
+  <input type="text" id="job" placeholder="What job? e.g. Chef, Driver" required style="width:100%; padding:12px; margin-bottom:10px;">
+  <textarea id="message" placeholder="Your Message" required style="width:100%; padding:12px; margin-bottom:10px;"></textarea>
+  <button type="submit" style="background:#25D366; color:white; padding:14px; border:none; border-radius:30px; width:100%; font-weight:bold;">Send To WhatsApp →</button>
 </form>
+
+<script>
+function sendToWhatsApp(e){
+  e.preventDefault();
+  var name = document.getElementById('name').value;
+  var loc = document.getElementById('location').value;
+  var job = document.getElementById('job').value;
+  var msg = document.getElementById('message').value;
+  var text = "Hi Emmanuel, My name is " + name + ". Location: " + loc + ". Job: " + job + ". Message: " + msg;
+  window.open("https://wa.me/2349118395739?text=" + encodeURIComponent(text), "_blank");
+}
+</script>
  
 </section>
 
